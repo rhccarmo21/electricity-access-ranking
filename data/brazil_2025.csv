@@ -1,0 +1,10 @@
+territory,area,indicator,access_pct
+Brazil,all,any_source,99.8
+North,all,any_source,99.4
+Northeast,all,any_source,99.8
+Southeast,all,any_source,99.9
+South,all,any_source,99.9
+Central-West,all,any_source,99.9
+Brazil,urban,any_source,99.9
+Brazil,rural,any_source,99.3
+North,rural,grid_only,84.9
