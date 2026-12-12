@@ -28,3 +28,6 @@ This release implements a descriptive study, not the proposed historical municip
 
 ## Authorship and reuse
 Original analysis code was generated with AI assistance for Roberto Cunha's portfolio. Publication was authorized; technical review by the owner remains pending. Proposed MIT licensing for original code only is pending approval. Source data and third-party materials retain their own terms; consult `docs/methodology.md`. The project does not represent or claim affiliation with IBGE, World Bank or other institutions.
+
+## Public policy brief (Portuguese)
+[Read the illustrated public policy report (HTML)](reports/relatorio-publico.html). Download the HTML and open it in a browser; it is self-contained and print-ready.
