@@ -1,5 +1,11 @@
 # Electricity Access Ranking
 
+[English](#english) · [Português](#português)
+
+---
+
+## English
+
 **LAB-002.QW-001 | v0.1.0 — reproducible descriptive study | 2026-12-12**
 
 ## Research question
@@ -31,3 +37,36 @@ Original analysis code was generated with AI assistance for Roberto Cunha's port
 
 ## Public policy brief (Portuguese)
 [Read the illustrated public policy report (HTML)](reports/relatorio-publico.html). Download the HTML and open it in a browser; it is self-contained and print-ready.
+
+### Research outputs
+
+| Resource | Link |
+| --- | --- |
+| Technical report (Portuguese) | [PDF](reports/relatorio-tecnico-pt-BR.pdf) |
+| Scientific figures | [Figures](reports/figures/) |
+| Publication materials | [LinkedIn materials](publications/linkedin/) |
+
+---
+
+## Português
+
+### Acesso à eletricidade: distribuição dos déficits
+
+**LAB-002.QW-001 | v0.1.0 — estudo descritivo reprodutível | 12/12/2026**
+
+Onde se concentram os déficits de acesso à eletricidade e como muda a priorização quando consideramos a privação relativa ou o número absoluto de pessoas afetadas? O estudo compara as 20 economias com menor acesso e os 20 maiores déficits absolutos publicados em Tracking SDG 7 (referência 2024), além do acesso domiciliar regional e urbano/rural brasileiro (PNAD 2025). As listas se sobrepõem e não constituem um censo mundial de países.
+
+### Resultados principais
+
+- Nigéria, República Democrática do Congo e Etiópia somam cerca de 229,2 milhões de pessoas sem acesso (35,0% da estimativa mundial).
+- Os 20 maiores déficits nacionais somam 510,7 milhões (aproximadamente 78% do total mundial).
+- Sudão do Sul apresenta a menor taxa publicada (5,4%); Nigéria, o maior déficit absoluto (87,2 milhões).
+- A diferença urbano-rural brasileira é de 0,6 ponto percentual; no Norte rural, 15,1% não têm acesso à rede geral, o que não equivale à ausência de eletricidade.
+
+### Reprodução e produtos
+
+Python 3.10 ou superior, biblioteca padrão; execute os comandos da seção inglesa. As figuras opcionais exigem matplotlib. Consulte [metodologia e proveniência](docs/methodology.md), [resumo em português](docs/README.pt-BR.md), [relatório PDF](reports/relatorio-tecnico-pt-BR.pdf), [relatório HTML](reports/relatorio-publico.html), [gráficos](reports/figures/) e [material editorial](publications/linkedin/). Resultados computacionais em `reports/metrics.json`.
+
+### Limites e autoria
+
+Esta versão implementa estudo descritivo, não ranking municipal histórico, serviço REST, pacote instalável, modelo causal ou painel interativo. Ingestão integral via API do Banco Mundial e coleta municipal não validadas. Estimativas arredondadas, sem intervalos de confiança obtidos; não se inferem causalidade, confiabilidade, acessibilidade financeira ou condições domiciliares a partir de agregados nacionais. Código original desenvolvido com assistência de IA; publicação autorizada, revisão técnica pelo titular pendente. Licença MIT proposta para código original ainda pendente de aprovação. Dados e materiais de terceiros mantêm seus termos. Não há vínculo institucional alegado com IBGE, Banco Mundial ou outras instituições.
